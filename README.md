@@ -5,7 +5,7 @@
 <!-- showcase:banner:end -->
 
 <!-- showcase:nav:start -->
-**CompleteTech Security** · [All repositories](https://github.com/CompleteTech-Security) · [Contributing](https://github.com/CompleteTech-Security/.github/blob/main/CONTRIBUTING.md) · [Security](SECURITY.md)
+**CompleteTech Security** · [All repositories](https://github.com/CompleteTech-Security) · [Docs](docs/) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
 <!-- showcase:nav:end -->
 
 <div align="center">
@@ -70,12 +70,17 @@ Corrections and improvements are welcome through issues and pull requests under 
 
 Licensed under CC BY 4.0; see `LICENSE`. CompleteTech LLC names and logos are reserved and are not licensed for reuse except to identify this project. Software in the linked repositories is governed by its own license.
 
+<!-- showcase:credit:start -->
+<!-- generated-by: github-showcase-skill v=1.0.0 std=ct-std-v1 -->
+<p align="center"><sub>README styled with <a href="https://github.com/CompleteTech-Skills/github-showcase-skill">github-showcase-skill</a> by CompleteTech LLC · <a href="https://github.com/CompleteTech-Skills/github-showcase-skill#quick-start">Get the skill</a></sub></p>
+<!-- showcase:credit:end -->
+
 <!-- showcase:footer:start -->
 <p align="center">
   <a href="https://www.complete.tech">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CompleteTech-LLC/.github/main/brand/logo-dark.png">
-      <img src="https://raw.githubusercontent.com/CompleteTech-LLC/.github/main/brand/logo.png" alt="CompleteTech LLC" width="200">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CompleteTech-Skills/github-showcase-skill/main/assets/brand/logo-dark.png">
+      <img src="https://raw.githubusercontent.com/CompleteTech-Skills/github-showcase-skill/main/assets/brand/logo.png" alt="CompleteTech LLC" width="200">
     </picture>
   </a>
   <br>

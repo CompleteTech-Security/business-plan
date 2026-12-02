@@ -1,9 +1,9 @@
 {
- "config_sha256": "07d711d1ba57ee61e2d71a6b4ca6c4d6a62862781fe940a194bc3a08519a10eb",
- "fingerprint": "6a80c3817100fb1a90f83fe9ea74a6c4216ff319fb76bb4139529faf018e933f",
+ "config_sha256": "06c33ba1e49aafdf8cd56813a9b1ac3c193bba6dc7d026f9adc9e6a12b142214",
+ "fingerprint": "3745f8b81ec3d4ebc3e9cbdb423956de2bb16b39e226bc4c919dc4e80c1c0cfb",
  "inputs": {
   "description": "Create a company-neutral business plan for an AI-enabled security and technology services practice.",
-  "icon_sha256": null,
+  "icon_sha256": "5e754b71d0e3d9a0b86de6b2e02122bfc82648883ac50c39cbb3e5e7f134632d",
   "language": "HTML",
   "license": "NOASSERTION",
   "override_sha256": "98bffe9753e16c353676490c52c9debe88f84ecc216e2126c043a5d94175ddd7",
@@ -69,9 +69,10 @@
    "sha256": "0be0672625a6f056f0b92f4c61045e3fa6a30d543aafc9d47296de1952d80178"
   },
   "card.svg": {
-   "bytes": 21607,
+   "bytes": 21315,
+   "fingerprint": "3745f8b81ec3d4ebc3e9cbdb423956de2bb16b39e226bc4c919dc4e80c1c0cfb",
    "repository_id": 1438957589,
-   "sha256": "7485caa73d90af92132df2844034c5f7aa4bb91cb0e4d708d3958810e17cb0c3"
+   "sha256": "42f21d8bb58e3e1403f8ec2da53aef6bc626bbe8dad866d9f1d7b3ba6b61bd46"
   }
  },
  "schema": 1,
